@@ -1,0 +1,1 @@
+Every message type sent through socket will be documented here
