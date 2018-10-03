@@ -7,6 +7,6 @@ message_stream: [ { role: 'admin' | 'user', message: String, timestamp: Date } ]
 
 The admin front-end can contain multiple chats, each of which is identified by a specific user:
 ```
-chats: [ { user: string, chat: message_stream } ]
+chats: [ { user: string, messages: message_stream } ]
 ```
 
