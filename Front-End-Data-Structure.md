@@ -2,7 +2,7 @@ The admin and index front-ends both have to save and update a conversation state
 
 The user front-end contains one chat, so it is represented by an array of messages and who sent them, which we call the message_stream:
 ```
-message_stream: [ { role: 'admin' | 'user', message: String } ]
+message_stream: [ { role: 'admin' | 'user', message: String, timestamp: Date } ]
 ```
 
 The admin front-end can contain multiple chats, each of which is identified by a specific user:
