@@ -1,12 +1,29 @@
 The admin and index front-ends both have to save and update a conversation state. This page will document the data structure that will save that state.
 
-The user front-end contains one chat, so it is represented by an array of messages and who sent them, which we call the message_stream:
+# Data Structures
+
+For a given message, we store the role of the sender (user vs admin), the contents of the message, and the time at which it was sent:
 ```
-message_stream: [ { role: 'admin' | 'user', message: String, timestamp: Date } ]
+messageObject : { role: 'admin' | 'user', message: string, timestamp: Date }
+```
+
+The user front-end contains one chat, so it is represented by an array of message objects, as well as a boolean to represent whether the stream is active or not. We call this object the messageStream:
+```
+messageStream: { messages: [messageObject], active: boolean }
 ```
 
 The admin front-end can contain multiple chats, each of which is identified by a specific user:
 ```
-chats: [ { user: string, messages: message_stream } ]
+chats: [ { user: string, messageStream: messageStream } ]
+```
+# Interface 
+
+To create a new chat with a given user, we use the function `newChat`. Given a user identifier (of type string), this function creates a new chat for that user if the identifier is unique or and logs an error if it is a duplicate user
+```
+function newChat(user)
 ```
 
+To append a message to a specific chat, we use the function `addMessage`. Given a user identifier (of type string) and a messageObject, this function appends the message object to that user's chat if it exists or logs an error if that user chat doesn't exist 
+```
+function addMessage(user, messageObject) 
+```
