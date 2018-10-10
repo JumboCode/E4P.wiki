@@ -4,17 +4,26 @@ The admin and index front-ends both have to save and update a conversation state
 
 For a given message, we store the role of the sender (user vs admin), the contents of the message, and the time at which it was sent:
 ```
-messageObject : { role: 'admin' | 'user', message: string, timestamp: Date }
+messageObject : { 
+    role: 'admin' | 'user',
+    message: string, 
+    timestamp: Date 
+}
 ```
 
-The user front-end contains one chat, so it is represented by an array of message objects, as well as a boolean to represent whether the stream is active or not. We call this object the messageStream:
+The user front-end contains one chat, so it is represented by an array of message objects, a string to identify the user, a boolean to represent whether the admin has accepted the chat, as well as a boolean to represent whether the stream is active or not. We call this object the messageStream:
 ```
-messageStream: { messages: [messageObject], active: boolean }
+messageStream: {
+    messages: [messageObject],
+    user: string,
+    accepted: boolean,
+    active: boolean
+}
 ```
 
-The admin front-end can contain multiple chats, each of which is identified by a specific user:
+The admin front-end can contain multiple chats:
 ```
-chats: [ { user: string, messageStream: messageStream } ]
+chats: [messageStream]
 ```
 # Interface 
 
