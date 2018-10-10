@@ -15,7 +15,7 @@ The user front-end contains one chat, so it is represented by an array of messag
 ```
 messageStream: {
     messages: [messageObject],
-    user: string,
+    userId: string,
     accepted: boolean,
     active: boolean
 }
@@ -29,7 +29,7 @@ chats: [messageStream]
 
 To create a new chat with a given user, we use the function `newChat`. Given a user identifier (of type string), this function creates a new chat for that user if the identifier is unique or and logs an error if it is a duplicate user
 ```
-function newChat(user)
+function newChat(userId)
 ```
 
 To create a message object, we use the function `createMessage`. Given a role and a message string, this function appends creates a new messageObject that can be sent to addMessage.
@@ -39,7 +39,7 @@ function createMessage(role, messageString)
 
 To append a message to a specific chat, we use the function `addMessage`. Given a user identifier (of type string) and a messageObject, this function appends the message object to that user's chat if it exists or logs an error if that user chat doesn't exist 
 ```
-function addMessage(user, messageObject) 
+function addMessage(userId, messageObject) 
 ```
 
 **Example Usage**
