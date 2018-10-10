@@ -25,7 +25,7 @@ function newChat(user)
 
 To create a message object, we use the function `createMessage`. Given a role and a message string, this function appends creates a new messageObject that can be sent to addMessage.
 ```
-function addMessage(role, messageString) 
+function createMessage(role, messageString) 
 ```
 
 To append a message to a specific chat, we use the function `addMessage`. Given a user identifier (of type string) and a messageObject, this function appends the message object to that user's chat if it exists or logs an error if that user chat doesn't exist 
