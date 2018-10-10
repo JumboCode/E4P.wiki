@@ -1,9 +1,8 @@
 # Socket.IO Documentation
 We are using Socket.IO, a JavaScript library that enables real-time, bidirectional and event-based communication, to implement a chat service for Tufts Ears 4 Peers.
+![Imgur](https://i.imgur.com/efRKD2v.png)
 
-![Imgur](https://imgur.com/cZB9phl.jpg)
-
-TODO: temporary diagram, add description
+TODO: add description
 
 ## Architecture Overview
 We will have two types of clients connecting to the server: Users and Admins. Users use the E4P service to chat with an Ear. Admins are the Ears on duty, who respond to User requests to chat.
@@ -11,7 +10,7 @@ We will have two types of clients connecting to the server: Users and Admins. Us
 ## Event Phases
 1. Initial user connect
      * User's unique socket ID is routed to every admin connected to the server
-     * User is added to a waiting list (front-end)
+     * User is added to a waiting list (front-end team)
 2. Admin pick up
      * Admin picks up a user who has connected to the server
      * All other admins notified via socket broadcasting that the user has been connected to an admin
