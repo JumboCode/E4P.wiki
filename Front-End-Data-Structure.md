@@ -41,3 +41,19 @@ To append a message to a specific chat, we use the function `addMessage`. Given 
 ```
 function addMessage(user, messageObject) 
 ```
+
+**Example Usage**
+```
+// Creates new chat with a user called 'chat1'
+newChat('chat1');
+
+// Creating a new chat with a duplicate user name will result in an error
+newChat('chat1');
+
+// Adds a message saying 'hello' from the 'chat1' user to the chat 
+messageObject = createMessage('user', 'hello');
+addMessage('chat1', messageObject);
+
+// Adding a message to a chat that does not exists will also result in an error
+addMessage('nonexistentChat', messageObject);
+```
