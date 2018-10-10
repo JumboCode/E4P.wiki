@@ -11,7 +11,7 @@ We will have two types of clients connecting to the server: Users and Admins. Us
 ## Event Phases
 1. Initial user connect
      * User's unique socket ID is routed to every admin connected to the server
-     * User is added to a "waiting list" (TODO: discuss more in depth)
+     * User is added to a waiting list (front-end)
 2. Admin pick up
      * Admin picks up a user who has connected to the server
      * All other admins notified via socket broadcasting that the user has been connected to an admin
@@ -37,9 +37,3 @@ When an admin connects to the server, they are placed in the admin room. This al
 * `send_message(id, m)`
 * `receive_message(from, m, time)`
 * `new_chat(id)`
-
-## Documentation TODO
-* Add descriptions
-* Create diagram
-* Check on socket room details
-* Add section on storing socket IDs in the database
