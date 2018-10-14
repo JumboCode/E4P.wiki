@@ -14,12 +14,16 @@ A notification of a new chat appears the same as a regular message notification,
 Threads can only be deleted once the other user signs off. 
 ![](https://user-images.githubusercontent.com/43223712/46750252-89d5b180-cc85-11e8-9029-4bc5a1a7ed85.png)
 
-[PDF of Admin Desktop](file:///Users/izdub/Desktop/Ears4Peers/E4P/E4PAdminDesktop.pdf)
 ## Admin Mobile: 
 (coming soon)
 
 ## User Desktop: 
-(coming soon)
+The first screen might be displayed on the E4P site, or be its own site (if this is the case more information about E4P can be added below the "need to talk?" button.
+![](https://user-images.githubusercontent.com/43223712/46923022-cedc4980-cfdf-11e8-90f7-3ce61e4e1b9d.png)
+Once the user has sent their first message... 
+![](https://user-images.githubusercontent.com/43223712/46923021-cdab1c80-cfdf-11e8-8049-92c6b03607fc.png)
+
+I've also added a navigation section in the top right corner, which could link to a number of different pages and could also include a log off button. I thought having a way to provide feedback within the page would be useful for E4P and it would also be useful if users had access to more resources if they need. 
 
 ## User Mobile : 
 (coming soon)
