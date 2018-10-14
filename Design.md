@@ -1,5 +1,6 @@
 # Wireframes:
 For reference for navigation between pages and page layouts and functions. 
+Orange arrows highlight a section that navigates when clicked. 
 ## Admin Desktop: 
 ### Login, Help Page, and receiving a chat notification. 
 ![](https://user-images.githubusercontent.com/43223712/46750255-8b9f7500-cc85-11e8-9a13-653b698148ab.png)
