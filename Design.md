@@ -14,6 +14,7 @@ A notification of a new chat appears the same as a regular message notification,
 Threads can only be deleted once the other user signs off. 
 ![](https://user-images.githubusercontent.com/43223712/46750252-89d5b180-cc85-11e8-9029-4bc5a1a7ed85.png)
 
+[PDF of Admin Desktop](file:///Users/izdub/Desktop/Ears4Peers/E4P/E4PAdminDesktop.pdf)
 ## Admin Mobile: 
 (coming soon)
 
@@ -22,4 +23,5 @@ Threads can only be deleted once the other user signs off.
 
 ## User Mobile : 
 (coming soon)
+
 
