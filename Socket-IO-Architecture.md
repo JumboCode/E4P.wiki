@@ -18,6 +18,9 @@ We will have two types of clients connecting to the server: Users and Admins. Us
 3. Chat
      * Messages are sent between the admin and user in a private room until the user chooses to disconnect
 4. User disconnect
+     * TODO need to architect admin disconnect event
+     * Admin is notified user disconnected
+     * If no admin had been matched, remove user from admin waiting lists
 
 ### Message Names 
 TODO: fix numbers in diagram, add a description
