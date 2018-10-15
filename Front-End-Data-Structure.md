@@ -42,6 +42,16 @@ To append a message to a specific chat, we use the function `addMessage`. Given 
 function addMessage(userId, messageObject) 
 ```
 
+If the user has disconnected and we want to deactivate a chat, we use the function `disconnectChat`. Given a userId, this function changes the `active` state of the chat with that user to false.
+```
+function disconnectChat(userId)
+```
+
+If the admin has accepted a chat , we use the function `acceptChat`. Given a userId, this function changes the `accepted` state of the chat with that user to true.
+```
+function acceptChat(userId)
+```
+
 **Example Usage**
 ```
 // Creates new chat with a user called 'chat1'
