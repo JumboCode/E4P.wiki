@@ -30,7 +30,7 @@ Entry page
 ![](https://user-images.githubusercontent.com/43223712/46925839-2dafbc00-cffc-11e8-8a65-9a2d1f6df9ce.png)
 ![](https://user-images.githubusercontent.com/43223712/46925837-2be5f880-cffc-11e8-866e-e9440ae57766.png)
 
-Optional: Adding an exit page
+Optional: Adding an exit button, and what happens when it is/is not activated. 
 ![](https://user-images.githubusercontent.com/43223712/46925840-2f797f80-cffc-11e8-99bd-9386cf91162f.png)
 
 
