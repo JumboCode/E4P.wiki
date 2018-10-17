@@ -1,0 +1,1 @@
+To test registering users through curl, try this: curl -d username="admin" -d password="123" localhost:3000/account/register
