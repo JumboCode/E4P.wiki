@@ -19,16 +19,14 @@ Threads can only be deleted once the other user signs off.
 
 ## User Desktop: 
 The first screen might be displayed on the E4P site, or be its own site (if this is the case more information about E4P can be added below the "need to talk?" button.
-![](https://user-images.githubusercontent.com/43223712/46923022-cedc4980-cfdf-11e8-90f7-3ce61e4e1b9d.png)
-Once the user has sent their first message... 
-![](https://user-images.githubusercontent.com/43223712/46923021-cdab1c80-cfdf-11e8-8049-92c6b03607fc.png)
+![](https://user-images.githubusercontent.com/43223712/47102415-b603ac00-d20a-11e8-9bed-115182d0263c.png)
 
 I've also added a navigation section in the top right corner, which could link to a number of different pages and could also include a log off button. I thought having a way to provide feedback within the page would be useful for E4P and it would also be useful if users had access to more resources if they need. 
 
 ## User Mobile : 
-### Entry page through exchanging messages
-![](https://user-images.githubusercontent.com/43223712/46925839-2dafbc00-cffc-11e8-8a65-9a2d1f6df9ce.png)
-![](https://user-images.githubusercontent.com/43223712/46925837-2be5f880-cffc-11e8-866e-e9440ae57766.png)
+### Entry page
+Swipe up to be paired with an ear. 
+![](https://user-images.githubusercontent.com/43223712/47102382-9a98a100-d20a-11e8-87e8-7d6abb5467ab.png)
 
 Optional: Adding an exit button, and what happens when it is/is not activated. 
 ![](https://user-images.githubusercontent.com/43223712/46925840-2f797f80-cffc-11e8-99bd-9386cf91162f.png)
