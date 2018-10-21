@@ -15,7 +15,21 @@ Threads can only be deleted once the other user signs off.
 ![](https://user-images.githubusercontent.com/43223712/46750252-89d5b180-cc85-11e8-9029-4bc5a1a7ed85.png)
 
 ## Admin Mobile: 
-(coming soon)
+These pages have the same notifications as Admin Desktop, but just have a different display and navigation. 
+### Login Page
+![](https://user-images.githubusercontent.com/43223712/47272084-53821700-d54e-11e8-9a83-5d59e1a88db0.png)
+### All chats 
+To navigate from an individual chat screen to view all of the chat the user can swipe left to right. 
+![](https://user-images.githubusercontent.com/43223712/47272085-54b34400-d54e-11e8-91ce-60e95509f24b.png)
+### New chat notification and acceptance
+![](https://user-images.githubusercontent.com/43223712/47272108-a22fb100-d54e-11e8-802d-18fb6e7bc92c.png)
+### Deleting a disconnected chat
+![](https://user-images.githubusercontent.com/43223712/47272090-57159e00-d54e-11e8-8b12-858322643ee4.png)
+
+
+
+
+
 
 ## User Desktop: 
 The first screen might be displayed on the E4P site, or be its own site (if this is the case more information about E4P can be added below the "need to talk?" button.
