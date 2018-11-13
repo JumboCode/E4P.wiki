@@ -45,4 +45,11 @@ Swipe up to be paired with an ear.
 Optional: Adding an exit button, and what happens when it is/is not activated. 
 ![](https://user-images.githubusercontent.com/43223712/46925840-2f797f80-cffc-11e8-99bd-9386cf91162f.png)
 
+# Sizing and Dimensions:
+### Sample Dimensions: 
+The content will float in the center of the screen, and as screen width changes the margins on either side of the main content will increase. The dimensions of the content will scale with a vertical change in screen size. 
+![](https://user-images.githubusercontent.com/43223712/48384982-b03ea080-e6ba-11e8-9aa5-9104b23450ee.png)
+The pixels serve more as a starting point for sizing. These columns are useful for showing the general ratios of the content. 
+![](https://user-images.githubusercontent.com/43223712/48385187-6c986680-e6bb-11e8-9acf-52d97dd81fc5.png)
+
 
