@@ -1,7 +1,9 @@
 # High Fidelity Design
+![](https://user-images.githubusercontent.com/43223712/48683588-f5137d00-eb7b-11e8-8536-f967fde8868a.png)
 
 # Sizing and Dimensions:
-
+Font sizes used. 
+![](https://user-images.githubusercontent.com/43223712/48683591-f80e6d80-eb7b-11e8-8f95-5a61f1c16827.png)
 
 ### Sample Dimensions: 
 The content will float in the center of the screen, and as screen width changes the margins on either side of the main content will increase. The dimensions of the content will scale with a vertical change in screen size. 
