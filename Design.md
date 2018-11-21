@@ -1,8 +1,12 @@
-# High Fidelity Design
+# Current Design
 ![](https://user-images.githubusercontent.com/43223712/48683588-f5137d00-eb7b-11e8-8536-f967fde8868a.png)
 
 # Sizing and Dimensions:
-Font sizes used. 
+## Style Guide with Fonts and Coloring
+![](https://user-images.githubusercontent.com/43223712/48812237-75162000-ecff-11e8-83a3-7e001b50c0d9.png)
+Where the fonts are used
+![](https://user-images.githubusercontent.com/43223712/48812239-79423d80-ecff-11e8-8eb2-06947e5fb94d.png)
+
 ![](https://user-images.githubusercontent.com/43223712/48683591-f80e6d80-eb7b-11e8-8f95-5a61f1c16827.png)
 
 ### Sample Dimensions: 
