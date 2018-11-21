@@ -1,15 +1,11 @@
 # Current Design
 ![](https://user-images.githubusercontent.com/43223712/48683588-f5137d00-eb7b-11e8-8536-f967fde8868a.png)
 
-# Sizing and Dimensions:
-## Style Guide with Fonts and Coloring
 ![](https://user-images.githubusercontent.com/43223712/48812237-75162000-ecff-11e8-83a3-7e001b50c0d9.png)
 Where the fonts are used
 ![](https://user-images.githubusercontent.com/43223712/48812239-79423d80-ecff-11e8-8eb2-06947e5fb94d.png)
 
-![](https://user-images.githubusercontent.com/43223712/48683591-f80e6d80-eb7b-11e8-8f95-5a61f1c16827.png)
-
-### Sample Dimensions: 
+### Dimensions: 
 The content will float in the center of the screen, and as screen width changes the margins on either side of the main content will increase. The dimensions of the content will scale with a vertical change in screen size. 
 ![](https://user-images.githubusercontent.com/43223712/48384982-b03ea080-e6ba-11e8-9aa5-9104b23450ee.png)
 The pixels serve more as a starting point for sizing. These columns are useful for showing the general ratios of the content. 
