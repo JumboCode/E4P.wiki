@@ -19,7 +19,7 @@ messageStream: {
     accepted: boolean,
     active: boolean,
     typing: boolean,
-    imageURL: string
+    icon: string
 }
 ```
 
