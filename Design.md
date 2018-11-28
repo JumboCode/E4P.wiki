@@ -3,6 +3,9 @@
 ![](https://user-images.githubusercontent.com/43223712/48683588-f5137d00-eb7b-11e8-8536-f967fde8868a.png)
 
 ## User
+
+<img width="762" alt="screen shot 2018-11-28 at 1 01 39 pm" src="https://user-images.githubusercontent.com/43223712/49173931-08101500-f313-11e8-8365-c4b2bf40cd12.png">
+
 <img width="644" alt="screen shot 2018-11-28 at 12 53 57 pm" src="https://user-images.githubusercontent.com/43223712/49171584-d4ca8780-f30c-11e8-9d57-49c99d9a546e.png">
 
 
