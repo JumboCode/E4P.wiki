@@ -29,9 +29,9 @@ chats: [messageStream]
 ```
 # Interface 
 
-To create a new chat with a given user, we use the function `newChat`. Given a user identifier (of type string), this function creates a new chat for that user if the identifier is unique or and logs an error if it is a duplicate user
+To create a new chat with a given user, we use the function `newChat`. Given a user identifier (of type string), this function creates a new chat with the given icon for that user if the identifier is unique or and logs an error if it is a duplicate user
 ```
-function newChat(userId)
+function newChat(userId, icon)
 ```
 
 To create a message object, we use the function `createMessage`. Given a role and a message string, this function appends creates a new messageObject that can be sent to addMessage.
