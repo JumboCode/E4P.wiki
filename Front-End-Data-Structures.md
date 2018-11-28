@@ -17,7 +17,9 @@ messageStream: {
     messages: [messageObject],
     userId: string,
     accepted: boolean,
-    active: boolean
+    active: boolean,
+    typing: boolean,
+    imageURL: string
 }
 ```
 
