@@ -25,7 +25,7 @@ We will have two types of clients connecting to the server: Users and Admins. Us
 ### Message Names 
 TODO: fix numbers in diagram, add a description
 1. 'user connect'
-2. 'user waiting', user room id
+2. 'user waiting', user room id, icon
 3. 'accept user', user room id
 4. 'user matched', user room id
 5. 'admin matched'
