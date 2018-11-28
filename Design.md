@@ -1,7 +1,61 @@
 # Current Design
 ![](https://user-images.githubusercontent.com/43223712/48683588-f5137d00-eb7b-11e8-8536-f967fde8868a.png)
 
-![](https://user-images.githubusercontent.com/43223712/48812237-75162000-ecff-11e8-83a3-7e001b50c0d9.png)
+## Color Scheme
+<img width="789" alt="screen shot 2018-11-28 at 12 22 33 pm" src="https://user-images.githubusercontent.com/43223712/49169698-61267b80-f308-11e8-8fa1-c474d8926f33.png">
+
+## Fonts 
+<img width="787" alt="screen shot 2018-11-28 at 12 22 28 pm" src="https://user-images.githubusercontent.com/43223712/49169753-8915df00-f308-11e8-980b-9811a9fbe818.png">
+
+Header 1
+ 
+    font-family: Roboto-Medium;
+    font-size: 57px;
+    color: rgba(255,255,255,0.87);
+    letter-spacing: 1.61px;
+    text-align: center;
+    line-height: 79px;
+Header 2
+
+    font-family: Roboto-Light;
+    font-size: 48px;
+    color: rgba(0,0,0,0.87);
+Header 3
+
+    font-family: Roboto-Light;
+    font-size: 34px;
+    color: rgba(0,0,0,0.87);
+    letter-spacing: 0.25px;
+Body
+
+     font-family: Roboto-Regular;
+    font-size: 24px;
+    color: rgba(0,0,0,0.87);
+    letter-spacing: 0.75px;
+    text-align: left;
+Subtitle 1
+
+    font-family: Roboto-Regular;
+    font-size: 16px;
+    color: #000000;
+    text-align: left;
+Subtitle 2
+
+    font-family: Roboto-Regular;
+    font-size: 14px;
+    color: rgba(0,0,0,0.87);
+    letter-spacing: 0.25px;
+    line-height: 20px;
+Button
+
+    font-family: Roboto-Medium;
+    font-size: 20px;
+    color: #000000;
+    letter-spacing: 3.3px;
+    text-align: left;
+
+
+
 Where the fonts are used
 ![](https://user-images.githubusercontent.com/43223712/48812239-79423d80-ecff-11e8-8eb2-06947e5fb94d.png)
 
