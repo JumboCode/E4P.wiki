@@ -10,11 +10,11 @@ Socket.IO is used to transport signaling data and as a fallback for clients wher
 
 ### Server:
 
-var io = require('socket.io')(server);
+    var io = require('socket.io')(server);
 
-var p2p = require('socket.io-p2p-server').Server;
+    var p2p = require('socket.io-p2p-server').Server;
 
-io.use(p2p);
+    io.use(p2p);
 
 
 
@@ -30,7 +30,7 @@ io.use(p2p);
 
     p2p.on('peer-msg', function (data) {
 
-    console.log('From a peer %s', data);
+        console.log('From a peer %s', data);
 
     });
 
