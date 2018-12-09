@@ -8,9 +8,9 @@ Ongoing list of potential security threats:
 
 Plan to fix vulnerabilities:
 * Run files through veracode
-* use jquery to filter out characters on message input
+* Use jquery to filter out characters on message input (chat.js now has an escapeMessage function that escapes "<" and ">" characters.
 * Add requirements for passwords like capitals and numbers
 * research mongoDB and socket
-* modify where admin.html is stored
+* Modify where admin.html is stored. Done, the server now does not expose the public root anymore, only the js, css, and img folders.
 * Verify account registration through an email to e4p
 
