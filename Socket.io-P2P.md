@@ -4,8 +4,6 @@ Socket.IO P2P establishes a bidirectional events channel between two peers with 
 
 Socket.IO is used to transport signaling data and as a fallback for clients where the WebRTC PeerConnection is not supported. 
 
-
-
 # Usage
 
 ### Server:
@@ -37,5 +35,10 @@ Socket.IO is used to transport signaling data and as a fallback for clients wher
 Full usage can be found here: [https://github.com/socketio/socket.io-p2p](https://github.com/socketio/socket.io-p2p)
 
 # Demo
+* Link to demo application: [https://github.com/socketio/socket.io-p2p/tree/master/examples/chat](https://github.com/socketio/socket.io-p2p/tree/master/examples/chat)
+* [Tutorial from official Socket.IO blog](https://socket.io/blog/socket-io-p2p/)
 
-Link to demo application: [https://github.com/socketio/socket.io-p2p/tree/master/examples/chat](https://github.com/socketio/socket.io-p2p/tree/master/examples/chat)
+# Background on peer-to-peer networks
+![P2P network]()
+![Client-server model network](https://imgur.com/qBQUeM6)
+[An overview of P2P networks](http://cs.berry.edu/~nhamid/p2p/)
