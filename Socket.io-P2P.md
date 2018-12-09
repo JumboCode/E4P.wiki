@@ -34,7 +34,7 @@ Socket.IO is used to transport signaling data and as a fallback for clients wher
 
     });
 
-
+Full usage can be found here: [https://github.com/socketio/socket.io-p2p](https://github.com/socketio/socket.io-p2p)
 
 # Demo
 
