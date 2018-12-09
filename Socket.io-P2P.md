@@ -4,9 +4,11 @@ Socket.IO P2P establishes a bidirectional events channel between two peers with 
 
 Socket.IO is used to transport signaling data and as a fallback for clients where the WebRTC PeerConnection is not supported. 
 
+
+
 # Usage
 
-Server:
+### Server:
 
 `var io = require('socket.io')(server);`
 
@@ -14,7 +16,9 @@ Server:
 
 `io.use(p2p);`
 
-Client:
+
+
+### Client:
 
 `var P2P = require('socket.io-p2p');`
 
@@ -29,6 +33,8 @@ Client:
   `console.log('From a peer %s', data);`
 
 `});`
+
+
 
 # Demo
 
