@@ -35,9 +35,13 @@ Socket.IO is used to transport signaling data and as a fallback for clients wher
 Full usage can be found here: [https://github.com/socketio/socket.io-p2p](https://github.com/socketio/socket.io-p2p)
 
 # Demo
-* Link to demo application: [https://github.com/socketio/socket.io-p2p/tree/master/examples/chat](https://github.com/socketio/socket.io-p2p/tree/master/examples/chat)
+* [Demo application](https://github.com/socketio/socket.io-p2p/tree/master/examples/chat)
 * [Tutorial from official Socket.IO blog](https://socket.io/blog/socket-io-p2p/)
 
 # Background on peer-to-peer networks
-![why isn't this working](https://i.imgur.com/efRKD2v.png)
 [An overview of P2P networks](http://cs.berry.edu/~nhamid/p2p/)
+### Client-server model network: 
+<img src="https://i.imgur.com/n45oOk0.png" width="250">
+
+### P2P model: 
+<img src="https://i.imgur.com/qBQUeM6.png" width="250">
