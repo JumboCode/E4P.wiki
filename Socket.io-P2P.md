@@ -39,5 +39,5 @@ Full usage can be found here: [https://github.com/socketio/socket.io-p2p](https:
 * [Tutorial from official Socket.IO blog](https://socket.io/blog/socket-io-p2p/)
 
 # Background on peer-to-peer networks
-![why isn't this working](https://imgur.com/efRKD2v)
+![why isn't this working](https://i.imgur.com/efRKD2v.png)
 [An overview of P2P networks](http://cs.berry.edu/~nhamid/p2p/)
