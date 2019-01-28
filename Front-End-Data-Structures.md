@@ -19,7 +19,8 @@ messageStream: {
     accepted: boolean,
     active: boolean,
     typing: boolean,
-    icon: string
+    icon: string,
+    alert: boolean
 }
 ```
 
