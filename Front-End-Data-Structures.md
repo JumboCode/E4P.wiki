@@ -20,7 +20,8 @@ messageStream: {
     active: boolean,
     typing: boolean,
     icon: string,
-    alert: boolean
+    alert: boolean,
+    currentMessage: string
 }
 ```
 
