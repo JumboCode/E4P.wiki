@@ -119,6 +119,11 @@ I've also added a navigation section in the top right corner, which could link t
 Swipe up to be paired with an ear. 
 ![](https://user-images.githubusercontent.com/43223712/47102382-9a98a100-d20a-11e8-87e8-7d6abb5467ab.png)
 
+
+
 Optional: Adding an exit button, and what happens when it is/is not activated. 
 ![](https://user-images.githubusercontent.com/43223712/46925840-2f797f80-cffc-11e8-99bd-9386cf91162f.png)
+
+Navbar on mobile. 
+![](file:///Users/titapapunne/Desktop/Screen%20Shot%202019-02-10%20at%209.14.57%20PM.png)
 
