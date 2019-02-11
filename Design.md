@@ -125,5 +125,4 @@ Optional: Adding an exit button, and what happens when it is/is not activated.
 ![](https://user-images.githubusercontent.com/43223712/46925840-2f797f80-cffc-11e8-99bd-9386cf91162f.png)
 
 Navbar on mobile. 
-![](file:///Users/titapapunne/Desktop/Screen%20Shot%202019-02-10%20at%209.14.57%20PM.png)
 
