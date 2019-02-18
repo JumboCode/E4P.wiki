@@ -90,6 +90,8 @@ A notification of a new chat appears the same as a regular message notification,
 ### Delete a thread
 Threads can only be deleted once the other user signs off. 
 ![](https://user-images.githubusercontent.com/43223712/46750252-89d5b180-cc85-11e8-9029-4bc5a1a7ed85.png)
+### User has disconnected.
+<img width="591" alt="the user has disconnected" src="https://user-images.githubusercontent.com/43229649/52924767-18290680-32fc-11e9-98a7-abbaa2fd62ae.png">
 
 ## Admin Mobile: 
 These pages have the same notifications as Admin Desktop, but just have a different display and navigation. 
