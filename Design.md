@@ -83,10 +83,10 @@ Message that is currently being viewed is one color.
 Notification is a bar on the right side of the message preview. 
 
 ### Login, Help Page, and notification
-![](https://user-images.githubusercontent.com/43223712/46750255-8b9f7500-cc85-11e8-9a13-653b698148ab.png)
+<img width="870" alt="login help page and notification" src="https://user-images.githubusercontent.com/43229649/52925868-3e04da00-3301-11e9-99d1-0272883b2b2c.png">
 ### New user online, notification to accept chat
 A notification of a new chat appears the same as a regular message notification, the admin must accept the chat before they can begin talking. 
-<img width="870" alt="login help page and notification" src="https://user-images.githubusercontent.com/43229649/52925868-3e04da00-3301-11e9-99d1-0272883b2b2c.png">
+<img width="810" alt="accept new chat" src="https://user-images.githubusercontent.com/43229649/52925937-a0f67100-3301-11e9-99b9-1d521d3ea0bf.png">
 ### Delete a thread
 Threads can only be deleted once the other user signs off. 
 ![](https://user-images.githubusercontent.com/43223712/46750252-89d5b180-cc85-11e8-9029-4bc5a1a7ed85.png)
