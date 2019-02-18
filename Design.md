@@ -119,8 +119,7 @@ I've also added a navigation section in the top right corner, which could link t
 ## User Mobile : 
 ### Entry page
 Swipe up to be paired with an ear. 
-![](https://user-images.githubusercontent.com/43223712/47102382-9a98a100-d20a-11e8-87e8-7d6abb5467ab.png)
-
+<img width="645" alt="user mobile" src="https://user-images.githubusercontent.com/43229649/52925177-e5800d80-32fd-11e9-85e9-770b9ecc7839.png">
 
 
 Optional: Adding an exit button, and what happens when it is/is not activated. 
