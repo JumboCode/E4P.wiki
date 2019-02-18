@@ -86,7 +86,7 @@ Notification is a bar on the right side of the message preview.
 ![](https://user-images.githubusercontent.com/43223712/46750255-8b9f7500-cc85-11e8-9a13-653b698148ab.png)
 ### New user online, notification to accept chat
 A notification of a new chat appears the same as a regular message notification, the admin must accept the chat before they can begin talking. 
-![](https://user-images.githubusercontent.com/43223712/46750246-880bee00-cc85-11e8-8df7-e20ab43eed87.png)
+<img width="870" alt="login help page and notification" src="https://user-images.githubusercontent.com/43229649/52925868-3e04da00-3301-11e9-99d1-0272883b2b2c.png">
 ### Delete a thread
 Threads can only be deleted once the other user signs off. 
 ![](https://user-images.githubusercontent.com/43223712/46750252-89d5b180-cc85-11e8-9029-4bc5a1a7ed85.png)
