@@ -31,6 +31,7 @@ TODO: fix numbers in diagram, add a description
 5. 'admin matched'
 6. 'user chat', message, user room id
 7. 'admin chat', message
+8. 'user unmatch', conversation
 
 ## Socket Rooms
 When an admin connects to the server, they are placed in the admin room. This allows broadcasting among admins only, not other users (e.g. can notify only admins that a new user has connected). When an admin picks up a user to being chatting (Phase 2), the admin will join the user's room so that the conversation will be private. The user will be notified that the admin has joined the chat. Note: admins can be in multiple rooms (i.e. chatting with multiple users) at once.
@@ -39,3 +40,16 @@ When an admin connects to the server, they are placed in the admin room. This al
 * `send_message(id, m)`
 * `receive_message(from, m, time)`
 * `new_chat(id)`
+
+## Conversations
+Conversations are stored on the server in an array with the following object structure:
+```
+conversationObject : { 
+    user: string,
+    icon: string,
+    room: string, 
+    accepted: boolean, 
+    connected: boolean,
+    connected_admin: string
+}
+```
