@@ -6,7 +6,8 @@
 
 <img width="762" alt="screen shot 2018-11-28 at 1 01 39 pm" src="https://user-images.githubusercontent.com/43223712/49173931-08101500-f313-11e8-8365-c4b2bf40cd12.png">
 
-<img width="762" alt="currently unavailalbe" src="https://user-images.githubusercontent.com/43229649/52926138-8ec90280-3302-11e9-91e1-a584a10fcad8.png">
+<img width="540" alt="screen shot 2019-02-24 at 4 59 54 pm" src="https://user-images.githubusercontent.com/43229649/53305975-bc0f3680-3855-11e9-8560-def90ba19b5b.png">
+
 
 
 <img width="644" alt="screen shot 2018-11-28 at 12 53 57 pm" src="https://user-images.githubusercontent.com/43223712/49171584-d4ca8780-f30c-11e8-9d57-49c99d9a546e.png">
