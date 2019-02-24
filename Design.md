@@ -116,7 +116,8 @@ To navigate from an individual chat screen to view all of the chat the user can 
 
 ## User Desktop: 
 The first screen might be displayed on the E4P site, or be its own site (if this is the case more information about E4P can be added below the "need to talk?" button.
-![](https://user-images.githubusercontent.com/43223712/47102415-b603ac00-d20a-11e8-9bed-115182d0263c.png)
+<img width="1008" alt="screen shot 2019-02-24 at 5 18 17 pm" src="https://user-images.githubusercontent.com/43229649/53306213-48225d80-3858-11e9-8908-558bb16f8cd4.png">
+
 
 I've also added a navigation section in the top right corner, which could link to a number of different pages and could also include a log off button. I thought having a way to provide feedback within the page would be useful for E4P and it would also be useful if users had access to more resources if they need. 
 
