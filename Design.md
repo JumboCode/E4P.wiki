@@ -4,7 +4,7 @@
 
 ## User
 
-<img width="762" alt="screen shot 2018-11-28 at 1 01 39 pm" src="https://user-images.githubusercontent.com/43223712/49173931-08101500-f313-11e8-8365-c4b2bf40cd12.png">
+<img width="931" alt="screen shot 2019-02-24 at 5 12 37 pm" src="https://user-images.githubusercontent.com/43229649/53306146-73f11380-3857-11e9-819d-e6c7bfa3750e.png">
 
 <img width="762" alt="screen shot 2019-02-24 at 4 59 54 pm" src="https://user-images.githubusercontent.com/43229649/53305975-bc0f3680-3855-11e9-8560-def90ba19b5b.png">
 
