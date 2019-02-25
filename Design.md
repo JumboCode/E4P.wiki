@@ -1,6 +1,7 @@
 # Current Design
 ## Admin
-<img width="760" alt="screen shot 2019-02-24 at 8 45 05 pm" src="https://user-images.githubusercontent.com/43229649/53309306-2b485300-3875-11e9-91de-790796547f2e.png">
+<img width="760" alt="screen shot 2019-02-24 at 9 21 46 pm" src="https://user-images.githubusercontent.com/43229649/53310329-5f724280-387a-11e9-85ac-dba5cea4bd34.png">
+
 
 ## User
 
