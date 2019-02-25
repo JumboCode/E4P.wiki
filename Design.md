@@ -9,8 +9,8 @@
 <img width="762" alt="screen shot 2019-02-24 at 4 59 54 pm" src="https://user-images.githubusercontent.com/43229649/53305975-bc0f3680-3855-11e9-8560-def90ba19b5b.png">
 
 
+<img width="870" alt="screen shot 2019-02-24 at 8 48 09 pm" src="https://user-images.githubusercontent.com/43229649/53309398-8da15380-3875-11e9-8144-1b0b9ad8ec98.png">
 
-<img width="644" alt="screen shot 2018-11-28 at 12 53 57 pm" src="https://user-images.githubusercontent.com/43223712/49171584-d4ca8780-f30c-11e8-9d57-49c99d9a546e.png">
 
 
 ## Color Scheme
