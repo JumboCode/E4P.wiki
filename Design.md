@@ -9,7 +9,7 @@
 <img width="762" alt="screen shot 2019-02-24 at 4 59 54 pm" src="https://user-images.githubusercontent.com/43229649/53305975-bc0f3680-3855-11e9-8560-def90ba19b5b.png">
 
 
-<img width="870" alt="screen shot 2019-02-24 at 8 48 09 pm" src="https://user-images.githubusercontent.com/43229649/53309398-8da15380-3875-11e9-8144-1b0b9ad8ec98.png">
+<img width="878" alt="screen shot 2019-02-24 at 9 19 08 pm" src="https://user-images.githubusercontent.com/43229649/53310204-e1ae3700-3879-11e9-84d5-e18614560ed6.png">
 
 
 
