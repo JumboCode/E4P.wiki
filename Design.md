@@ -1,6 +1,6 @@
 # Current Design
 ## Admin
-![](https://user-images.githubusercontent.com/43223712/48683588-f5137d00-eb7b-11e8-8536-f967fde8868a.png)
+<img width="760" alt="screen shot 2019-02-24 at 8 45 05 pm" src="https://user-images.githubusercontent.com/43229649/53309306-2b485300-3875-11e9-91de-790796547f2e.png">
 
 ## User
 
