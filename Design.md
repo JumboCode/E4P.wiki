@@ -11,10 +11,6 @@
 <img width="762" alt="screen shot 2019-02-24 at 4 59 54 pm" src="https://user-images.githubusercontent.com/43229649/53305975-bc0f3680-3855-11e9-8560-def90ba19b5b.png">
 
 
-<img width="878" alt="screen shot 2019-02-24 at 9 19 08 pm" src="https://user-images.githubusercontent.com/43229649/53310204-e1ae3700-3879-11e9-84d5-e18614560ed6.png">
-
-
-
 ## Color Scheme
 <img width="789" alt="screen shot 2018-11-28 at 12 22 33 pm" src="https://user-images.githubusercontent.com/43223712/49169698-61267b80-f308-11e8-8fa1-c474d8926f33.png">
 
@@ -42,7 +38,7 @@ Header 3
     letter-spacing: 0.25px;
 Body
 
-     font-family: Roboto-Regular;
+    font-family: Roboto-Regular;
     font-size: 24px;
     color: rgba(0,0,0,0.87);
     letter-spacing: 0.75px;
