@@ -1,6 +1,7 @@
 # Current Design
 ## Admin
-<img width="760" alt="screen shot 2019-02-24 at 9 21 46 pm" src="https://user-images.githubusercontent.com/43229649/53310329-5f724280-387a-11e9-85ac-dba5cea4bd34.png">
+![Admin Active Chat](https://user-images.githubusercontent.com/43229649/54051179-2f4a6e00-41af-11e9-8fc8-4014a446ba67.png)
+
 
 
 ## User
