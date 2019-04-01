@@ -1,7 +1,6 @@
 # Current Design
 ## Admin
-![Admin Active Chat](https://user-images.githubusercontent.com/43229649/54051179-2f4a6e00-41af-11e9-8fc8-4014a446ba67.png)
-
+<img width="906" alt="admin" src="https://user-images.githubusercontent.com/43229649/55298274-ce533600-53fa-11e9-8362-4eb48e85037f.png">
 
 
 ## User
@@ -115,7 +114,7 @@ To navigate from an individual chat screen to view all of the chat the user can 
 
 ## User Desktop: 
 The first screen might be displayed on the E4P site, or be its own site (if this is the case more information about E4P can be added below the "need to talk?" button.
-![User Active Chat](https://user-images.githubusercontent.com/43229649/54051475-f4950580-41af-11e9-8b68-d6f0cdf52050.png)
+<img width="899" alt="1" src="https://user-images.githubusercontent.com/43229649/55298304-e9be4100-53fa-11e9-8090-c3378754a582.png">
 
 
 I've also added a navigation section in the top right corner, which could link to a number of different pages and could also include a log off button. I thought having a way to provide feedback within the page would be useful for E4P and it would also be useful if users had access to more resources if they need. 
